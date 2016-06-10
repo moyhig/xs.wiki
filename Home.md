@@ -1,1 +1,1 @@
-Welcome to the xs wiki!
+[RCX]
