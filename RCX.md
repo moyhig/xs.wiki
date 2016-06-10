@@ -1,2 +1,2 @@
-Build on Linux
-Biuld on MacOSX
+* Build on Linux
+* Build on MacOSX
