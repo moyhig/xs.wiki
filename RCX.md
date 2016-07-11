@@ -1,4 +1,4 @@
 * Build on Linux
 * Build on MacOSX
 
-$$ y = x^2 $$
+$y = x^2$
