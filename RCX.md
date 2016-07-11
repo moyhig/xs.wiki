@@ -1,4 +1,6 @@
 * Build on Linux
 * Build on MacOSX
 
-$y = x^2$
+``` math
+y = x^2
+```
